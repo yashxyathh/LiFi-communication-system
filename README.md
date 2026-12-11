@@ -247,8 +247,8 @@ lifi-communication-system/
 
 ## Author
 
-**Yashasvi**  
-B.Tech Computer Science — 1st Year  
+**Yashasvi Yatharth**  
+B.Tech Computer Science(SRMIST) — 1st Year  
 Semiconductor Course Mini Project  
 April 2026
 
