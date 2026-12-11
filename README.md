@@ -61,7 +61,7 @@ LCD displays: M:1 R:7bps OK
 | ✅ Checksum Error Detection | Shows OK or ERR on LCD |
 | 📊 Data Rate Display | Real-time bps shown after each message |
 | 🔢 Message Counter | Tracks total messages received |
-| •−• Morse Code Mode | Type `!message` to blink Morse code |
+| •−• Morse Code Mode | Type `!message` to blink Morse code |currently its not working
 | 🔄 Auto Screen Clear | LCD resets for each new message |
 
 ---
